@@ -1,4 +1,4 @@
-# PropOpt: unduhan installer
+# PropOpt Desktop
 
 **PropOpt** adalah aplikasi Windows untuk merancang propeler UAS/UAV kecil:
 
@@ -10,13 +10,15 @@
 
 Antarmuka dan dokumentasi berbahasa Indonesia. Dasar ilmiah: Wisniewski dkk., *Designing Small Propellers for Optimum Efficiency and Low Noise Footprint*, AIAA 2015-2267.
 
-Repo ini hanya berisi installer. Halaman lengkap: <https://aerodidaktika.buyung112011.workers.dev/software/propopt/>
+Halaman lengkap: <https://aerodidaktika.buyung112011.workers.dev/software/propopt/>
 
-## Unduh
+## Cara mendapatkan
 
-Buka **[Releases](../../releases/latest)**, lalu unduh `PropOpt-Setup-<versi>.exe` di bagian *Assets*.
+PropOpt Desktop adalah software berbayar. Installer dikirim setelah pemesanan lewat [WhatsApp](https://wa.me/6282225086280) atau email buyung112011@gmail.com.
 
-## Cara memasang
+Ingin mencoba dulu? **[PropOpt Web](https://aerodidaktika.buyung112011.workers.dev/alat/propopt/)** gratis dan berjalan di browser: desain MIL dan analisis BEMT dengan mesin hitung yang sama.
+
+## Cara memasang (setelah menerima installer)
 
 1. Klik dua kali installer. Bila Windows menampilkan "Windows protected your PC", klik **More info** → **Run anyway** (installer belum bertanda tangan digital).
 2. Ikuti langkahnya (Next → Install). Tidak perlu hak admin, Python, atau Miniconda.
@@ -26,7 +28,7 @@ Butuh sekitar 1,5 GB ruang disk, Windows 10/11 64-bit. Untuk menghapus: Settings
 
 ## Status dan ketentuan
 
-Versi beta, gratis, disediakan apa adanya tanpa jaminan. Hasil noise adalah estimasi relatif untuk membandingkan desain, bukan nilai dB mutlak.
+Lisensi mengikuti ketentuan yang disepakati saat pemesanan. Hasil noise adalah estimasi relatif untuk membandingkan desain, bukan nilai dB mutlak.
 
 ## Masalah dan masukan
 
